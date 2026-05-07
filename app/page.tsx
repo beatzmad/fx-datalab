@@ -118,6 +118,13 @@ const pairs = marketData
               </p>
             </div>
 
+            <Link
+              href="/ranking"
+              className="text-sm text-zinc-400 hover:text-white"
+            >
+              ランキングをすべて見る →
+            </Link>
+
             <div className="text-right text-xs text-zinc-400">
               Updated
               <div className="text-zinc-300">
